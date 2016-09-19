@@ -1,4 +1,3 @@
-# Usage: Uploading data to Google Sheets
 
 **DISCLAIMER: The usage of a Google Spreadsheet is based on the proof-of-concept nature of this application. There are better more efficient methodologies to push data to a backend, and to store it**
 

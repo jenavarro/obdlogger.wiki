@@ -40,5 +40,6 @@ For Windows:
 
 Additionally to displaying the OBD sensor data live as it is received, the mobile app can store the data locally on the device and upload it in raw mode to a Google Sheet whenever a WIFI connection is enabled (this is to prevent using mobile data usage).
 To enable the data upload, in the app Configuration, a valid URL shall be provided for the _Google Web APP Url for log uploading_ property.
+Refer to this [wiki](https://github.com/jenavarro/obdlogger/wiki/Configuring-Data-upload) for additional information.
 
 ## Acknowledgements

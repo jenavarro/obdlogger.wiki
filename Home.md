@@ -42,3 +42,6 @@ Select InfluxDB in the target option. Provide an InfluxDB host and port
 Select CSV in the target option. Data will be saved to data/android/obdlogger/data folder in the phone. A single .csv per day will be created and data for that day will be appended
 
 ## Acknowledgements
+
+This software is heavily based on the npm module bluetooth-obd authored by Eric Smekens and licensed as Apache License 2.0
+
